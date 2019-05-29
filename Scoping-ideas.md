@@ -31,6 +31,15 @@ __Define stable isotope-specific units__
 
 Here I could define some basic units for the different conversions (e.g., delta decimal in SLAP vs pure ratios). In the context of the `units` package, I would likely have to build a table that highlights how the units in the package relate to how they are normally expressed. Those conversions could be expressed in a couple of different ways, depending on the output: For viewing in R itself, for export to an html file, and for export the a pdf via LaTeX. This would help explain some of the weirdness associated with the units, considering the limitations of the `units` and `udunits2` packages.
 
+__Pros of approach__
+
+* This would likely integrate better with the rest of the isotope ecosystem. For example, with known units, I'd never have to worry about someone passing non-sensical inputs.
+
+__Cons of approach__
+
+* This will likely take me longer to figure out.
+* I'd have to build my architecture around another package that may change a lot in the future.
+
 ### Strategy: Functional
 
 This would be the simplest form. It would literally just take in the information in the primary functionality section and spit out the converted units. I could potentially still incorporate error via the `errors` package. To keep things as simple as possible I would not share methods for defining units. The output would be a dataframe with two columns:
