@@ -5,6 +5,10 @@ The intent of this journal is to provide notes related to:
 
 These notes include some key information at the top and then the rest are in reverse chronological order, so the most recent date is first.
 
+Just a reminder of some really useful git and GitHub commands and strategies:
+
+* https://kbroman.org/github_tutorial/
+
 Useful packages for R package development:
 
 * `available`: A great package for checking a bunch of stuff related to the name of a package including: availability on CRAN and definitions on Urban Dictionary (for unintentionally offensive names).
@@ -58,7 +62,12 @@ For an example of developer tags see the [`usethis` library](https://usethis.r-l
 
 Implemented a lot of what I've learned related to R package development to generate the first "working" (it can be attached, but does not have any actual functionality) version of the package.
 
-Got Travis and Appveyor running. Also got codecov up, but there are no tests yet, so that badge isn't really that useful, yet.
+Got Travis and Appveyor running. Also got codecov up, but there are no tests yet, so that badge isn't really that useful, yet. Here's where I can find more information about each service for this repo:
+
+* travis: https://travis-ci.org/wetlandscapes/isotopeconverter
+    * Building an R Project: https://docs.travis-ci.com/user/languages/r
+* appveyor: https://ci.appveyor.com/project/wetlandscapes/isotopeconverter
+* codecov: https://codecov.io/gh/wetlandscapes/isotopeconverter
 
 I think I should probably setup a devel branch for the package so I'm not over-working the continuous integration tools.
 
