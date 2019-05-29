@@ -22,6 +22,9 @@ Useful packages for R package development:
    * https://testthat.r-lib.org/
    * https://github.com/r-lib/testthat
    * https://cran.r-project.org/web/packages/testthat/index.html
+* `covr`: Used with the codecov badge to automatically determine how much of a package has unit tests.
+* `rhub`: Used to test if an R package can be installed on multiple platforms. Can think of it as an R-specific alternative to Travis and Appveyor that is not quite as mature.
+   * https://github.com/r-hub/rhub
 * `rmarkdown`: Great for making websites and other stuff using a form of markdown and R.
    * https://rmarkdown.rstudio.com/
    * https://cran.r-project.org/web/packages/rmarkdown/index.html
@@ -50,6 +53,14 @@ Continuous integration:
 * lifecycle: This may actually be specific to the tidyverse, but thought I'd check it out.
 
 For an example of developer tags see the [`usethis` library](https://usethis.r-lib.org/).
+
+# 2019-05-28
+
+Implemented a lot of what I've learned related to R package development to generate the first "working" (it can be attached, but does not have any actual functionality) version of the package.
+
+Got Travis and Appveyor running. Also got codecov up, but there are no tests yet, so that badge isn't really that useful, yet.
+
+I think I should probably setup a devel branch for the package so I'm not over-working the continuous integration tools.
 
 # 2019-05-27
 
@@ -317,9 +328,6 @@ Shortcuts below are for Windows.
 ### Additional notes
 
 * Helpers for tidyverse development using `usethis`: https://usethis.r-lib.org/reference/tidyverse.html
-
-## Notes from the [`usethis` Setup vignette](https://usethis.r-lib.org/articles/articles/usethis-setup.html)
-
 
 
 # 2019-05-26
