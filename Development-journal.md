@@ -58,6 +58,10 @@ Continuous integration:
 
 For an example of developer tags see the [`usethis` library](https://usethis.r-lib.org/).
 
+# 2019-05-30
+
+Added a `devel` branch for messing around with the development of the package.
+
 # 2019-05-28
 
 Implemented a lot of what I've learned related to R package development to generate the first "working" (it can be attached, but does not have any actual functionality) version of the package.
